@@ -12,8 +12,8 @@ body {
 
 .image-container {
   position: relative;
-  width: 200px;
-  height: 200px;
+  width: 250px;
+  height: 250px;
   transform-style: preserve-3d;
   transform: perspective(1000px) rotateY(0deg);
   transition: transform 0.7s;
@@ -60,4 +60,10 @@ body {
 
 #next {
   right: 20%;
+}
+
+#atras{
+  left: 20%;
+   
+
 }
